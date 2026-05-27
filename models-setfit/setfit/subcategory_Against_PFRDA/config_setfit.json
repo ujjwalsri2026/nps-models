@@ -1,0 +1,9 @@
+{
+  "normalize_embeddings": false,
+  "labels": [
+    "Others",
+    "PFRDA service issues",
+    "Regulatory grievances",
+    "Regulatory policy complaints"
+  ]
+}

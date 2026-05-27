@@ -1,0 +1,26 @@
+{
+  "labels": [
+    "Change in signature/photograph request not updated",
+    "Change in subscriber details without subscriber consent - Nomination",
+    "Change in subscriber details without subscriber consent - Personal",
+    "Change in subscriber details without subscriber consent - Scheme Setup",
+    "Change in subscriber details without subscriber consent - Switch Units",
+    "Change request given but not updated in account - Employment",
+    "Change request given but not updated in account - Nomination",
+    "Change request given but not updated in account - Personal",
+    "Change request given but not updated in account - Scheme Setup",
+    "Change request processed incorrectly - Tier I",
+    "Change request processed incorrectly - Tier II",
+    "Change request updated incorrectly - Employment",
+    "Change request updated incorrectly - Nomination",
+    "Change request updated incorrectly - Personal",
+    "Change request updated incorrectly - Scheme Setup",
+    "Nodal office not accepting change request - Tier I",
+    "Nodal office not accepting change request - Tier II",
+    "Others - Tier I",
+    "Others - Tier II",
+    "Status of Change Request - Tier I",
+    "Status of Change Request - Tier II"
+  ],
+  "normalize_embeddings": false
+}

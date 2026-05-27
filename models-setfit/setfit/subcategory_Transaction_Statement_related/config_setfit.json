@@ -1,0 +1,10 @@
+{
+  "normalize_embeddings": false,
+  "labels": [
+    "Others - Tier I",
+    "Others - Tier II",
+    "Statement of Transaction not received",
+    "Transaction Statement Not Received - Tier I",
+    "Transaction Statement Not Received - Tier II"
+  ]
+}

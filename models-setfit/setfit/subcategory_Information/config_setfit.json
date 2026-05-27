@@ -1,0 +1,30 @@
+{
+  "labels": [
+    "CRA Charges related - Tier I",
+    "CRA Charges related - Tier II",
+    "Change request/Modification in the account - Tier I",
+    "Change request/Modification in the account - Tier II",
+    "IPIN/TPIN - Procedure to access",
+    "Others",
+    "Others - Tier I",
+    "Others - Tier II",
+    "PIN Related",
+    "Procedure for Change/Modification in Subscriber Account",
+    "Procedure for Inter Sector Shifting of Subscriber",
+    "Procedure for shifting of PRAN",
+    "Procedure to Open NPS account/NPS information",
+    "Procedure to Open eNPS account/eNPS related",
+    "Procedure to upload contribution files - Tier I",
+    "Procedure to upload contribution files - Tier II",
+    "Procedure to view Transaction Statement",
+    "Procedure to withdraw Tier I amount",
+    "Procedure to withdraw Tier II amount",
+    "Procedure to withdraw from Tier 1 account",
+    "Status of PRAN application",
+    "Tier II Information",
+    "Tier II related",
+    "Transaction Statement related - Tier I",
+    "Transaction Statement related - Tier II"
+  ],
+  "normalize_embeddings": false
+}

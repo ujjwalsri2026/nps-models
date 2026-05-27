@@ -1,0 +1,20 @@
+{
+  "normalize_embeddings": false,
+  "labels": [
+    "Error in PRAN Details - Tier I",
+    "Error in PRAN Details - Tier II",
+    "Incorrect PRAN account details (on registration) - Employment",
+    "Incorrect PRAN account details (on registration) - Nomination",
+    "Incorrect PRAN account details (on registration) - Personal",
+    "Incorrect PRAN account details (on registration) - Scheme Setup",
+    "Others - Tier I",
+    "Others - Tier II",
+    "PRAN Account not in active status - Tier I",
+    "PRAN Account not in active status - Tier II",
+    "PRAN allotted but cards not received",
+    "PRAN card not received",
+    "PRAN not allotted /partially allotted",
+    "Request for PRAN card reprint not initiated by POP-SP",
+    "Request for duplicate PRAN card not initiated by PAO"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "normalize_embeddings": false,
+  "labels": [
+    "Against NPS Trust",
+    "Against PFRDA",
+    "Contribution related",
+    "Email/SMS alerts",
+    "Information",
+    "PIN Related",
+    "PRAN Related",
+    "Processing of change request by the Nodal Office",
+    "Tier II",
+    "Transaction Statement related",
+    "UPS Related - Enquiry",
+    "UPS Related - Grievance",
+    "Withdrawal"
+  ]
+}

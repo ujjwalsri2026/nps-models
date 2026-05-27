@@ -1,0 +1,11 @@
+{
+  "category": "Transaction_Statement_related",
+  "train_size": 52769,
+  "val_size": 11308,
+  "test_size": 11308,
+  "num_classes": 3,
+  "best_val_macro_f1": 0.7633,
+  "test_macro_f1": 0.7633,
+  "test_weighted_f1": 0.7601,
+  "test_loss": 0.5462
+}

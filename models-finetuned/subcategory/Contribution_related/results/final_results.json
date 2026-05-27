@@ -1,0 +1,11 @@
+{
+  "category": "Contribution_related",
+  "train_size": 159885,
+  "val_size": 34261,
+  "test_size": 34262,
+  "num_classes": 3,
+  "best_val_macro_f1": 0.6975,
+  "test_macro_f1": 0.6975,
+  "test_weighted_f1": 0.6975,
+  "test_loss": 0.6826
+}

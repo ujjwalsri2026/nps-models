@@ -1,0 +1,15 @@
+{
+  "normalize_embeddings": false,
+  "labels": [
+    "Death withdrawal not initiated / not authorised / amount not received",
+    "Exit not initiated / not authorised / amount not received",
+    "Others",
+    "Partial withdrawal not initiated / not authorised / amount not received",
+    "Pre-mature withdrawal not initiated / not authorised / amount not received",
+    "Tier 1 withdrawal amount not received",
+    "Tier II Withdrawal amount not received",
+    "Tier II withdrawal not initiated",
+    "Withdrawal Instructions not effected",
+    "Withdrawal amount not received"
+  ]
+}

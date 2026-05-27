@@ -1,0 +1,8 @@
+{
+  "labels": [
+    "Alerts not received - Tier I",
+    "Alerts not received - Tier II",
+    "Others"
+  ],
+  "normalize_embeddings": false
+}

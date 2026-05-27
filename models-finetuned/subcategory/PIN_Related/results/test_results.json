@@ -1,0 +1,40 @@
+{
+  "category": "PIN_Related",
+  "test_loss": 0.6882,
+  "weighted_f1": 0.7118,
+  "macro_f1": 0.7102,
+  "zero_f1_classes": [],
+  "zero_f1_classes_count": 0,
+  "per_class_report": {
+    "123": {
+      "precision": 0.6398858075040783,
+      "recall": 0.8046153846153846,
+      "f1-score": 0.7128577919127669,
+      "support": 1950.0
+    },
+    "80": {
+      "precision": 0.83125,
+      "recall": 0.7093333333333334,
+      "f1-score": 0.7654676258992805,
+      "support": 1875.0
+    },
+    "999": {
+      "precision": 0.7016021361815754,
+      "recall": 0.6092753623188406,
+      "f1-score": 0.6521874030406454,
+      "support": 1725.0
+    },
+    "macro avg": {
+      "precision": 0.7242459812285512,
+      "recall": 0.7077413600891861,
+      "f1-score": 0.710170940284231,
+      "support": 5550.0
+    },
+    "weighted avg": {
+      "precision": 0.7237179746930037,
+      "recall": 0.7117117117117117,
+      "f1-score": 0.7117743717182269,
+      "support": 5550.0
+    }
+  }
+}

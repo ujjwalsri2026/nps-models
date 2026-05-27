@@ -1,0 +1,9 @@
+{
+  "labels": [
+    "Others",
+    "Trust management grievances",
+    "Trust policy complaints",
+    "Trust service quality issues"
+  ],
+  "normalize_embeddings": false
+}

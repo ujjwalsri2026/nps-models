@@ -1,0 +1,40 @@
+{
+  "category": "Contribution_related",
+  "test_loss": 0.6826,
+  "weighted_f1": 0.6975,
+  "macro_f1": 0.6975,
+  "zero_f1_classes": [],
+  "zero_f1_classes_count": 0,
+  "per_class_report": {
+    "107": {
+      "precision": 0.6244541484716157,
+      "recall": 0.7638353765323993,
+      "f1-score": 0.6871479774705581,
+      "support": 11420.0
+    },
+    "119": {
+      "precision": 0.7970355398349335,
+      "recall": 0.8286489799492164,
+      "f1-score": 0.812534878729341,
+      "support": 11421.0
+    },
+    "999": {
+      "precision": 0.6985390188858535,
+      "recall": 0.5149286402241485,
+      "f1-score": 0.5928427419354839,
+      "support": 11421.0
+    },
+    "macro avg": {
+      "precision": 0.706676235730801,
+      "recall": 0.7024709989019214,
+      "f1-score": 0.6975085327117944,
+      "support": 34262.0
+    },
+    "weighted avg": {
+      "precision": 0.7066786355348771,
+      "recall": 0.7024692078687759,
+      "f1-score": 0.69750883510381,
+      "support": 34262.0
+    }
+  }
+}

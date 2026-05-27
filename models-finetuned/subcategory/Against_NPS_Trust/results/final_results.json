@@ -1,0 +1,11 @@
+{
+  "category": "Against_NPS_Trust",
+  "train_size": 19625,
+  "val_size": 4206,
+  "test_size": 4206,
+  "num_classes": 13,
+  "best_val_macro_f1": 0.5308,
+  "test_macro_f1": 0.5308,
+  "test_weighted_f1": 0.5533,
+  "test_loss": 1.1961
+}

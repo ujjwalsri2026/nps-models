@@ -1,0 +1,82 @@
+{
+  "model": "NPS_Category_Classifier",
+  "test_loss": 0.968,
+  "weighted_f1": 0.6693,
+  "macro_f1": 0.6715,
+  "zero_f1_classes": [],
+  "zero_f1_classes_count": 0,
+  "per_class_report": {
+    "999": {
+      "precision": 0.7884936075597554,
+      "recall": 0.49771929824561406,
+      "f1-score": 0.6102387610238761,
+      "support": 5700.0
+    },
+    "Contribution related": {
+      "precision": 0.6371521503433322,
+      "recall": 0.7052,
+      "f1-score": 0.6694513005505981,
+      "support": 7500.0
+    },
+    "Email/SMS alerts": {
+      "precision": 0.7626324014585866,
+      "recall": 0.732,
+      "f1-score": 0.7470022961136151,
+      "support": 6000.0
+    },
+    "Information": {
+      "precision": 0.595086754853118,
+      "recall": 0.46186666666666665,
+      "f1-score": 0.5200810749943698,
+      "support": 7500.0
+    },
+    "PIN Related": {
+      "precision": 0.8141553855208946,
+      "recall": 0.8321552113099714,
+      "f1-score": 0.8230568984752696,
+      "support": 6649.0
+    },
+    "PRAN Related": {
+      "precision": 0.5677037410253181,
+      "recall": 0.6009333333333333,
+      "f1-score": 0.5838461040222812,
+      "support": 7500.0
+    },
+    "Processing of change request by the Nodal Office": {
+      "precision": 0.5752830388318696,
+      "recall": 0.7249333333333333,
+      "f1-score": 0.6414960769276149,
+      "support": 7500.0
+    },
+    "Tier II": {
+      "precision": 0.701665902491212,
+      "recall": 0.6861455686743386,
+      "f1-score": 0.6938189511863382,
+      "support": 6691.0
+    },
+    "Transaction Statement related": {
+      "precision": 0.6299212598425197,
+      "recall": 0.672,
+      "f1-score": 0.650280627056319,
+      "support": 7500.0
+    },
+    "Withdrawal": {
+      "precision": 0.7590346060528668,
+      "recall": 0.7925333333333333,
+      "f1-score": 0.7754223468788729,
+      "support": 7500.0
+    },
+    "macro avg": {
+      "precision": 0.6831128847979473,
+      "recall": 0.670548674489659,
+      "f1-score": 0.6714694437229155,
+      "support": 70040.0
+    },
+    "weighted avg": {
+      "precision": 0.6768951358631774,
+      "recall": 0.6715305539691605,
+      "f1-score": 0.6693254442189186,
+      "support": 70040.0
+    }
+  }
+}

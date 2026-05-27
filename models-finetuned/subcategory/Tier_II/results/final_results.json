@@ -1,0 +1,11 @@
+{
+  "category": "Tier_II",
+  "train_size": 25200,
+  "val_size": 5400,
+  "test_size": 5400,
+  "num_classes": 3,
+  "best_val_macro_f1": 0.8549,
+  "test_macro_f1": 0.8549,
+  "test_weighted_f1": 0.855,
+  "test_loss": 0.3929
+}

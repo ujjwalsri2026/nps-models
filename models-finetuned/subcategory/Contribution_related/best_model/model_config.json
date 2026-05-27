@@ -1,0 +1,23 @@
+{
+  "category": "Contribution_related",
+  "model_name": "distilbert-base-uncased",
+  "num_classes": 3,
+  "classes": [
+    "107",
+    "119",
+    "999"
+  ],
+  "hidden_size": 256,
+  "dropout": 0.3,
+  "max_length": 256,
+  "rare_threshold": 50000,
+  "augment_minority": true,
+  "epochs": 4,
+  "encoder_lr": 1e-05,
+  "head_lr": 0.0001,
+  "grad_clip": 0.5,
+  "grad_accum_steps": 4,
+  "best_macro_f1_val": 0.6975,
+  "test_macro_f1": 0.6975,
+  "test_weighted_f1": 0.6975
+}

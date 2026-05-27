@@ -1,0 +1,40 @@
+{
+  "category": "Processing_of_change_request_by_the_Nodal_Office",
+  "test_loss": 0.9857,
+  "weighted_f1": 0.5251,
+  "macro_f1": 0.525,
+  "zero_f1_classes": [],
+  "zero_f1_classes_count": 0,
+  "per_class_report": {
+    "114": {
+      "precision": 0.5682954982685648,
+      "recall": 0.514813523875915,
+      "f1-score": 0.5402340892465253,
+      "support": 2869.0
+    },
+    "126": {
+      "precision": 0.5171102661596958,
+      "recall": 0.5793397231096912,
+      "f1-score": 0.5464590657960824,
+      "support": 2817.0
+    },
+    "999": {
+      "precision": 0.4943574808882417,
+      "recall": 0.4822443181818182,
+      "f1-score": 0.488225777458206,
+      "support": 2816.0
+    },
+    "macro avg": {
+      "precision": 0.5265877484388342,
+      "recall": 0.5254658550558081,
+      "f1-score": 0.5249729775002712,
+      "support": 8502.0
+    },
+    "weighted avg": {
+      "precision": 0.526846632614169,
+      "recall": 0.5254057868736768,
+      "f1-score": 0.5250706398162965,
+      "support": 8502.0
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "category": "Email_SMS_alerts",
+  "test_loss": 0.527,
+  "weighted_f1": 0.7446,
+  "macro_f1": 0.7488,
+  "zero_f1_classes": [],
+  "zero_f1_classes_count": 0,
+  "per_class_report": {
+    "110": {
+      "precision": 0.6062956204379562,
+      "recall": 0.6797953964194373,
+      "f1-score": 0.6409452616349168,
+      "support": 1955.0
+    },
+    "121": {
+      "precision": 0.6785199423354157,
+      "recall": 0.6343216531895777,
+      "f1-score": 0.6556768052008358,
+      "support": 2226.0
+    },
+    "999": {
+      "precision": 0.9731471535982814,
+      "recall": 0.9273285568065507,
+      "f1-score": 0.949685534591195,
+      "support": 1954.0
+    },
+    "macro avg": {
+      "precision": 0.7526542387905512,
+      "recall": 0.7471485354718553,
+      "f1-score": 0.7487692004756492,
+      "support": 6135.0
+    },
+    "weighted avg": {
+      "precision": 0.7493435807214152,
+      "recall": 0.7421352893235534,
+      "f1-score": 0.7446243014612093,
+      "support": 6135.0
+    }
+  }
+}

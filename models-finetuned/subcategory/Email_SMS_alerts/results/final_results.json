@@ -1,0 +1,11 @@
+{
+  "category": "Email_SMS_alerts",
+  "train_size": 28630,
+  "val_size": 6135,
+  "test_size": 6135,
+  "num_classes": 3,
+  "best_val_macro_f1": 0.7488,
+  "test_macro_f1": 0.7488,
+  "test_weighted_f1": 0.7446,
+  "test_loss": 0.527
+}

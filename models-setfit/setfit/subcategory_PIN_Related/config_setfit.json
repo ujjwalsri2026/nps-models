@@ -1,0 +1,14 @@
+{
+  "normalize_embeddings": false,
+  "labels": [
+    "One Time Password (OTP) not received",
+    "Others",
+    "PIN Mailer Not Received",
+    "PIN Not Legible",
+    "Request for I-Pin re-issue not initiated by PAO",
+    "Request for I-Pin reissue not initiated by POP-SP",
+    "Request for T-Pin re-issue not initiated by PAO",
+    "Request for T-Pin reissue not initiated by POP-SP",
+    "T-Pin/I-Pin not received"
+  ]
+}

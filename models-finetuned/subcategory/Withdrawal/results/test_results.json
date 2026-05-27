@@ -1,0 +1,40 @@
+{
+  "category": "Withdrawal",
+  "test_loss": 0.7899,
+  "weighted_f1": 0.6386,
+  "macro_f1": 0.6392,
+  "zero_f1_classes": [],
+  "zero_f1_classes_count": 0,
+  "per_class_report": {
+    "131": {
+      "precision": 0.6218981279930343,
+      "recall": 0.5659667194928685,
+      "f1-score": 0.5926156399087327,
+      "support": 5048.0
+    },
+    "98": {
+      "precision": 0.6506762849413886,
+      "recall": 0.7428453778052295,
+      "f1-score": 0.6937127475485484,
+      "support": 4857.0
+    },
+    "999": {
+      "precision": 0.6473388143660753,
+      "recall": 0.6161449752883031,
+      "f1-score": 0.6313568263346697,
+      "support": 4856.0
+    },
+    "macro avg": {
+      "precision": 0.6399710757668328,
+      "recall": 0.6416523575288005,
+      "f1-score": 0.639228404597317,
+      "support": 14761.0
+    },
+    "weighted avg": {
+      "precision": 0.6397367216740617,
+      "recall": 0.6406747510331279,
+      "f1-score": 0.6386257918693679,
+      "support": 14761.0
+    }
+  }
+}

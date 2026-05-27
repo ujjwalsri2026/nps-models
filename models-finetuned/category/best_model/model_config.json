@@ -1,0 +1,27 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "num_classes": 10,
+  "classes": [
+    "999",
+    "Contribution related",
+    "Email/SMS alerts",
+    "Information",
+    "PIN Related",
+    "PRAN Related",
+    "Processing of change request by the Nodal Office",
+    "Tier II",
+    "Transaction Statement related",
+    "Withdrawal"
+  ],
+  "hidden_size": 256,
+  "dropout": 0.3,
+  "max_length": 256,
+  "epochs": 4,
+  "encoder_lr": 1e-05,
+  "head_lr": 0.0001,
+  "grad_clip": 0.5,
+  "grad_accum_steps": 4,
+  "best_macro_f1_val": 0.6715,
+  "test_macro_f1": 0.6715,
+  "test_weighted_f1": 0.6693
+}

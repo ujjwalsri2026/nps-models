@@ -1,0 +1,40 @@
+{
+  "category": "Transaction_Statement_related",
+  "test_loss": 0.5462,
+  "weighted_f1": 0.7601,
+  "macro_f1": 0.7633,
+  "zero_f1_classes": [],
+  "zero_f1_classes_count": 0,
+  "per_class_report": {
+    "109": {
+      "precision": 0.6537383177570093,
+      "recall": 0.7406034939121228,
+      "f1-score": 0.6944651278232812,
+      "support": 3778.0
+    },
+    "129": {
+      "precision": 0.7082775247789981,
+      "recall": 0.6727735368956743,
+      "f1-score": 0.6900691635129844,
+      "support": 3930.0
+    },
+    "999": {
+      "precision": 0.9471927162367223,
+      "recall": 0.8669444444444444,
+      "f1-score": 0.9052936910804931,
+      "support": 3600.0
+    },
+    "macro avg": {
+      "precision": 0.7697361862575766,
+      "recall": 0.7601071584174138,
+      "f1-score": 0.7632759941389197,
+      "support": 11308.0
+    },
+    "weighted avg": {
+      "precision": 0.7661167151856778,
+      "recall": 0.7572515033604528,
+      "f1-score": 0.7600564514867492,
+      "support": 11308.0
+    }
+  }
+}

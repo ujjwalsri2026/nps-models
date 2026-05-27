@@ -1,0 +1,23 @@
+{
+  "model": "NPS_Category_Classifier",
+  "train_size": 326852,
+  "val_size": 70040,
+  "test_size": 70040,
+  "num_classes": 10,
+  "classes": [
+    "999",
+    "Contribution related",
+    "Email/SMS alerts",
+    "Information",
+    "PIN Related",
+    "PRAN Related",
+    "Processing of change request by the Nodal Office",
+    "Tier II",
+    "Transaction Statement related",
+    "Withdrawal"
+  ],
+  "best_val_macro_f1": 0.6715,
+  "test_macro_f1": 0.6715,
+  "test_weighted_f1": 0.6693,
+  "test_loss": 0.968
+}

@@ -1,0 +1,11 @@
+{
+  "loss_type": "cosine",
+  "trained_with_triplet_loss": false,
+  "training_config": {
+    "sampling_strategy": "oversampling",
+    "samples_per_label": null
+  },
+  "text_pipeline_version": "v1.0",
+  "training_timestamp": 1779858298.562017,
+  "model_version": "1.1.0"
+}

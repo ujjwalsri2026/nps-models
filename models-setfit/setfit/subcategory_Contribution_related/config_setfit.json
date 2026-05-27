@@ -1,0 +1,20 @@
+{
+  "normalize_embeddings": false,
+  "labels": [
+    "Contribution details not uploaded",
+    "Contribution not reflected in account - Tier I",
+    "Contribution not reflected in account - Tier II",
+    "Delay in credit of contribution - Tier I",
+    "Delay in credit of contribution - Tier II",
+    "Delay in uploading contribution amount by Trustee Bank",
+    "Incorrect Tier II contribution amount reflected",
+    "Incorrect contribution amount reflected",
+    "Incorrect contribution amount uploaded",
+    "Incorrect contribution reflected - Tier I",
+    "Incorrect contribution reflected - Tier II",
+    "Others - Tier I",
+    "Others - Tier II",
+    "Tier II Contribution not reflected in account",
+    "Transaction ID not generated for the contribution file"
+  ]
+}

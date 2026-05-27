@@ -1,0 +1,11 @@
+{
+  "category": "Withdrawal",
+  "train_size": 68880,
+  "val_size": 14760,
+  "test_size": 14761,
+  "num_classes": 3,
+  "best_val_macro_f1": 0.6392,
+  "test_macro_f1": 0.6392,
+  "test_weighted_f1": 0.6386,
+  "test_loss": 0.7899
+}

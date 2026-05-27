@@ -1,0 +1,11 @@
+{
+  "category": "PRAN_Related",
+  "train_size": 159742,
+  "val_size": 34231,
+  "test_size": 34231,
+  "num_classes": 3,
+  "best_val_macro_f1": 0.7794,
+  "test_macro_f1": 0.7794,
+  "test_weighted_f1": 0.777,
+  "test_loss": 0.5498
+}

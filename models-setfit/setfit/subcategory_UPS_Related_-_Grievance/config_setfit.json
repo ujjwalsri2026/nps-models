@@ -1,0 +1,10 @@
+{
+  "labels": [
+    "Issue in Contribution File Upload for UPS",
+    "Issue in Monthly Payout for UPS",
+    "Issue in NPS to UPS Migration Process",
+    "Issue in Subscriber Registration for UPS",
+    "Issue in Withdrawal process for UPS"
+  ],
+  "normalize_embeddings": false
+}

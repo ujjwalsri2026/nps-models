@@ -1,0 +1,40 @@
+{
+  "category": "Tier_II",
+  "test_loss": 0.3929,
+  "weighted_f1": 0.855,
+  "macro_f1": 0.8549,
+  "zero_f1_classes": [],
+  "zero_f1_classes_count": 0,
+  "per_class_report": {
+    "128": {
+      "precision": 0.7817095588235294,
+      "recall": 0.8723076923076923,
+      "f1-score": 0.8245273873000485,
+      "support": 1950.0
+    },
+    "57": {
+      "precision": 0.9397450753186558,
+      "recall": 0.9011111111111111,
+      "f1-score": 0.9200226885989791,
+      "support": 1800.0
+    },
+    "999": {
+      "precision": 0.8618157543391188,
+      "recall": 0.7824242424242425,
+      "f1-score": 0.8202033036848793,
+      "support": 1650.0
+    },
+    "macro avg": {
+      "precision": 0.8610901294937681,
+      "recall": 0.851947681947682,
+      "f1-score": 0.8549177931946357,
+      "support": 5400.0
+    },
+    "weighted avg": {
+      "precision": 0.8588649573961128,
+      "recall": 0.8544444444444445,
+      "f1-score": 0.8550379066283904,
+      "support": 5400.0
+    }
+  }
+}
